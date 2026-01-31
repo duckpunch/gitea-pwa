@@ -1,0 +1,24 @@
+{
+  "name": "Gitea",
+  "short_name": "Gitea",
+  "description": "Git with a cup of tea - A painless self-hosted Git service",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#609926",
+  "orientation": "any",
+  "icons": [
+    {
+      "src": "/assets/img/logo.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    },
+    {
+      "src": "/assets/img/logo.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    }
+  ]
+}
